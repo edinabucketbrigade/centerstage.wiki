@@ -1,1 +1,1 @@
-Welcome to the centerstage wiki.  Please click a document on the right.
+Welcome to the Centerstage wiki.  Please click a document on the right.
